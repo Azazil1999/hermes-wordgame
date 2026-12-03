@@ -1,0 +1,17 @@
+{
+  "name": "hermes-wordgame",
+  "version": "1.0.0",
+  "description": "A simple word game for make.fun bounty",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server . -p 8080",
+    "build": "echo 'No build step, pure HTML game'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/user/hermes-wordgame.git"
+  },
+  "keywords": ["word", "game", "make.fun"],
+  "author": "",
+  "license": "MIT"
+}
